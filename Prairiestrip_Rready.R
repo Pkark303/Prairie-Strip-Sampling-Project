@@ -1,4 +1,4 @@
-# Load the package
+# Load the package first
 install.packages(c("emmeans", "multcomp", "multcompView"))
 
 install.packages("ggResidpanel")
